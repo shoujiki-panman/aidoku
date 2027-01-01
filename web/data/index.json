@@ -2,7 +2,7 @@
   "_about": "AI読（アイドク）の公開データの目次。人間向けの説明は README.md、機械向けはこのファイル。まずここを読めば、どこに何があり、どこまで測ってあるかが分かる。",
   "name": "AI読（アイドク）公開データ",
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:16:46+00:00",
+  "generated_at": "2027-01-01T03:24:31+00:00",
   "homepage": "https://shoujiki-panman.github.io/aidoku/web/",
   "repository": "https://github.com/shoujiki-panman/aidoku",
   "base_url": "https://shoujiki-panman.github.io/aidoku/web/data/",
@@ -414,8 +414,8 @@
       "title": "ページの見張り",
       "description": "採点済みページが変わっていないかの毎日の確認（LLMは呼ばない）。変わっていれば測り直しが必要という意味で、悪くなったという意味ではない。",
       "path": "site-status.json",
-      "bytes": 31577,
-      "sha256": "5e314191c4464625f91f23021ce949c075a35af753acda17029d6d0f6a91d3fb",
+      "bytes": 31626,
+      "sha256": "64cad8c9d7a87654183f3cde923532a65ca39536637733e7507c1952af806c0b",
       "records": {
         "path": "items",
         "count": 68
